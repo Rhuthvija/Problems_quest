@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rhuthvija/Problems_quest/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/Rhuthvija/Problems_quest/tree/master/0349-intersection-of-two-arrays) |
 | [0735-asteroid-collision](https://github.com/Rhuthvija/Problems_quest/tree/master/0735-asteroid-collision) |
 | [1732-find-the-highest-altitude](https://github.com/Rhuthvija/Problems_quest/tree/master/1732-find-the-highest-altitude) |
@@ -61,9 +62,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rhuthvija/Problems_quest/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/Rhuthvija/Problems_quest/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
 |  |
 | ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rhuthvija/Problems_quest/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/Rhuthvija/Problems_quest/tree/master/0349-intersection-of-two-arrays) |
 <!---LeetCode Topics End-->
