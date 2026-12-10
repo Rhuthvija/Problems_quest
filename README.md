@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Rhuthvija/Problems_quest/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rhuthvija/Problems_quest/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/Rhuthvija/Problems_quest/tree/master/0349-intersection-of-two-arrays) |
 | [0735-asteroid-collision](https://github.com/Rhuthvija/Problems_quest/tree/master/0735-asteroid-collision) |
@@ -67,6 +68,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Rhuthvija/Problems_quest/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rhuthvija/Problems_quest/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/Rhuthvija/Problems_quest/tree/master/0349-intersection-of-two-arrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Rhuthvija/Problems_quest/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
