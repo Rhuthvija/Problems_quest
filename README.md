@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0006-zigzag-conversion](https://github.com/Rhuthvija/Problems_quest/tree/master/0006-zigzag-conversion) |
 | [0649-dota2-senate](https://github.com/Rhuthvija/Problems_quest/tree/master/0649-dota2-senate) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Rhuthvija/Problems_quest/tree/master/1657-determine-if-two-strings-are-close) |
 | [2390-removing-stars-from-a-string](https://github.com/Rhuthvija/Problems_quest/tree/master/2390-removing-stars-from-a-string) |
