@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Rhuthvija/Problems_quest/tree/master/0012-integer-to-roman) |
 | [0014-longest-common-prefix](https://github.com/Rhuthvija/Problems_quest/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Rhuthvija/Problems_quest/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0020-valid-parentheses](https://github.com/Rhuthvija/Problems_quest/tree/master/0020-valid-parentheses) |
 | [0649-dota2-senate](https://github.com/Rhuthvija/Problems_quest/tree/master/0649-dota2-senate) |
 | [1657-determine-if-two-strings-are-close](https://github.com/Rhuthvija/Problems_quest/tree/master/1657-determine-if-two-strings-are-close) |
 | [2390-removing-stars-from-a-string](https://github.com/Rhuthvija/Problems_quest/tree/master/2390-removing-stars-from-a-string) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/Rhuthvija/Problems_quest/tree/master/0020-valid-parentheses) |
 | [0735-asteroid-collision](https://github.com/Rhuthvija/Problems_quest/tree/master/0735-asteroid-collision) |
 | [2390-removing-stars-from-a-string](https://github.com/Rhuthvija/Problems_quest/tree/master/2390-removing-stars-from-a-string) |
 ## Greedy
@@ -118,4 +120,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Rhuthvija/Problems_quest/tree/master/0019-remove-nth-node-from-end-of-list) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Rhuthvija/Problems_quest/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
