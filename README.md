@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Rhuthvija/Problems_quest/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Rhuthvija/Problems_quest/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rhuthvija/Problems_quest/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0031-next-permutation](https://github.com/Rhuthvija/Problems_quest/tree/master/0031-next-permutation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rhuthvija/Problems_quest/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/Rhuthvija/Problems_quest/tree/master/0349-intersection-of-two-arrays) |
 | [0735-asteroid-collision](https://github.com/Rhuthvija/Problems_quest/tree/master/0735-asteroid-collision) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Rhuthvija/Problems_quest/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Rhuthvija/Problems_quest/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rhuthvija/Problems_quest/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0031-next-permutation](https://github.com/Rhuthvija/Problems_quest/tree/master/0031-next-permutation) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Rhuthvija/Problems_quest/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0349-intersection-of-two-arrays](https://github.com/Rhuthvija/Problems_quest/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
